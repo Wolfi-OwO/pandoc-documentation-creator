@@ -2,7 +2,7 @@
 
 [![pipeline](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/badges/main/pipeline.svg)](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/-/pipelines)
 [![latest-release](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/-/badges/release.svg)](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/-/releases/permalink/latest)
-![Views](https://hits.sh/github.com/Wolfi-OwO/pandoc-documentation-creator.svg?label=views&color=2f6f9f)
+![Views](https://www.woofi-developments.at/api/views/pandoc-documentation-creator.svg)
 
 **Maintainer:** Phillip Kofler (<koflerphillip@outlook.com>)
 
