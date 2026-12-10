@@ -1,4 +1,4 @@
-FROM pandoc/latex:3.9
+FROM pandoc/latex:3.14
 
 ARG VERSION
 ARG BUILD_DATE
