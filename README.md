@@ -1,4 +1,6 @@
-# Pandoc Documentation Creator
+<p align="center"><img src=".github/brand/cover.png" alt="pandoc-documentation-creator" width="100%"></p>
+
+# <img src=".github/brand/icon.svg" width="32" height="32" alt=""> Pandoc Documentation Creator
 
 [![pipeline](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/badges/main/pipeline.svg)](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/-/pipelines)
 [![latest-release](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/-/badges/release.svg)](https://gitlab.com/WoofiOwO/pandoc-documentation-creator/-/releases/permalink/latest)
