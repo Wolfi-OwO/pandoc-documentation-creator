@@ -2,7 +2,7 @@
 .gitignore
 .gitlab-ci.yml
 README.md
-LICENCE
+LICENSE
 build-pdf.sh
 output/
 *.pdf

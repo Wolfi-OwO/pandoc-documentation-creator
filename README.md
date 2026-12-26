@@ -366,7 +366,7 @@ Contributions welcome! Areas for improvement:
 
 ## License
 
-See [LICENCE](LICENCE) file for details.
+See [LICENSE](LICENSE) file for details.
 
 ## Credits
 
