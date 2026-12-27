@@ -7,7 +7,6 @@ import os
 import sys
 import json
 import hashlib
-import base64
 import urllib.request
 import urllib.error
 from pathlib import Path
@@ -63,7 +62,7 @@ def create_image(code, diagram_type, output_format='png'):
     except urllib.error.HTTPError as e:
         print(f"Error generating {diagram_type} diagram (HTTP {e.code}): {e.reason}", file=sys.stderr)
         if e.code == 400:
-            print(f"Diagram code may be invalid", file=sys.stderr)
+            print("Diagram code may be invalid", file=sys.stderr)
         return None
     except urllib.error.URLError as e:
         print(f"Error connecting to Kroki service: {e}", file=sys.stderr)

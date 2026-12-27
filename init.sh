@@ -216,6 +216,7 @@ prompt_build_configuration() {
     prompt_with_default "Input files (space-separated, relative to project root)" "chapters/*.md" input_files
 
     CONFIG_OUTPUT_NAME="${output_name}"
+    # shellcheck disable=SC2034  # read by the config writer below
     CONFIG_INPUT_FILES="${input_files}"
     CONFIG_INPUT_DIR="$(normalize_input_dir "${input_files}")"
     CONFIG_INPUT_FILES_CONTAINER="$(to_container_paths "${input_files}")"

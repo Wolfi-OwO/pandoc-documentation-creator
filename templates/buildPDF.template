@@ -124,7 +124,7 @@ echo "Header: ${HEADER}"
 echo "Code caption filter: ${CODE_CAPTION_FILTER}"
 echo "Diagram size filter: ${DIAGRAM_SIZE_FILTER}"
 echo "SVG raster filter: ${SVG_TO_RASTER_FILTER}"
-echo "Input files: $@"
+echo "Input files: $*"
 echo "Working directory: $(pwd)"
 
 ########
